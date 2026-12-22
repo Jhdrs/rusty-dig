@@ -1,0 +1,58 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="icon.png">
+  <img src="icon-light.png" alt="Rusty Dig icon: a shovel with Ferris the crab" width="230" align="left">
+</picture>
+
+# Rusty Dig
+
+**A macro for DIG, the Roblox experience created by WoozyNate.** Written in Rust, for Windows.
+
+It digs, plays the minigame, sells and chisels for you, with a small window over the game and an overlay that shows what it sees.
+
+**[Download the latest version](https://github.com/Jhdrs/rusty-dig/releases/latest)**
+
+<br clear="left">
+
+## What it does
+
+- **Dig:** digs in the area you mark, or turning in place, and plays the minigame.
+- **Passive:** you move and dig, and it only plays the minigame.
+- **Chisel:** chisels a charm until it has the stats you want.
+- **Around the digging:** Auto Sell, Auto favorite, Gear swap, Auto Totem, Auto Horn, and a filter to dig only the rarities you choose.
+- **Overlay:** your area, the holes around it and the players nearby, drawn over the game.
+- **Efficiency:** uses as little of the PC as it can.
+
+## How to use
+
+1. Download the ZIP, extract it to a folder of its own and open `dig.exe`.
+2. Open DIG and take your shovel out.
+3. Optional: press F4 and drag over a piece of free ground to mark your area.
+4. Press F1 to start, and F1 again to stop.
+
+| Key | What it does |
+|---|---|
+| F1 | Start or stop |
+| F3 | Show or hide the overlay |
+| F4 | Mark the area (Esc cancels) |
+| F5 | Clear the area |
+| F8 | Quit |
+
+Windows may warn that it does not know the program, because it has no paid Windows certificate. You can check the download yourself: see [SECURITY.md](SECURITY.md).
+
+## Privacy
+
+- It collects nothing about you: no telemetry, no accounts, no identifiers.
+- Its logs stay on your PC and are deleted after 30 days.
+- It connects to nothing on its own. Only when you press **Check for updates** does it connect, to GitHub.
+
+## Safe updates
+
+Every release is signed with a key that is kept off GitHub. The program installs an update only if you accept it and the signature is valid, and it keeps the version you had if the new one does not start.
+
+**Check files**, in Settings > Info, tells whether your copy is exactly the one that was signed. To check a download without trusting the program, follow the steps in [SECURITY.md](SECURITY.md).
+
+## Please note
+
+Rusty Dig is a fan project. It is not made, endorsed or supported by WoozyNate or Roblox. Using macros may go against the rules of Roblox or of the game: you use it at your own risk.
+
+This repository holds the releases. The source code is not public.
