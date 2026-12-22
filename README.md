@@ -19,7 +19,7 @@ It digs, plays the minigame, sells and chisels for you, with a small window over
 - **Passive:** you move and dig, and it only plays the minigame.
 - **Chisel:** chisels a charm until it has the stats you want.
 - **Around the digging:** Auto Sell, Auto favorite, Gear swap, Auto Totem, Auto Horn, and a filter to dig only the rarities you choose.
-- **Overlay:** your area, the holes around it and the players nearby, drawn over the game.
+- **Overlay:** your area, the holes around it, the players nearby and the rare craters, drawn over the game and on its map.
 - **Efficiency:** uses as little of the PC as it can.
 
 ## How to use
@@ -43,11 +43,12 @@ Windows may warn that it does not know the program, because it has no paid Windo
 
 - It collects nothing about you: no telemetry, no accounts, no identifiers.
 - Its logs stay on your PC and are deleted after 30 days.
-- It connects to nothing on its own. Only when you press **Check for updates** does it connect, to GitHub.
+- It connects only to GitHub, and only for updates: once each time it opens, to look for a new version, and when you press **Check for updates** or **Install**. The first time you open it, it does not connect, so you can turn the look at opening off before it ever happens.
+- To turn it off: Settings > Info > **Look for updates when it opens**. Then it connects only when you press a button.
 
 ## Safe updates
 
-Every release is signed with a key that is kept off GitHub. The program installs an update only if you accept it and the signature is valid, and it keeps the version you had if the new one does not start.
+Every release is signed with a key that is kept off GitHub. An arrow at the top of the window tells you when there is a new version. The program installs it only if you accept it and the signature is valid, and it keeps the version you had if the new one does not start.
 
 **Check files**, in Settings > Info, tells whether your copy is exactly the one that was signed. To check a download without trusting the program, follow the steps in [SECURITY.md](SECURITY.md).
 

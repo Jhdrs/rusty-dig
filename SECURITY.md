@@ -42,5 +42,5 @@ The program also has a **Check files** button, in Settings > Info. It finds dama
 
 - It reads Roblox's memory and sends keys and clicks to it. It does not write to the game's memory or change its files.
 - It does not need to run as administrator.
-- It connects only to GitHub, and only when you press **Check for updates** or accept an update.
+- It connects only to GitHub, and only for updates: to look for a new version when it opens (not the first time, and you can turn it off in Settings > Info), when you press **Check for updates**, and when you accept an update. It sends nothing about you or your PC; GitHub sees your IP address, as any website does.
 - Its settings and logs are in `%LOCALAPPDATA%\dig-rs`. Delete that folder to remove them.
