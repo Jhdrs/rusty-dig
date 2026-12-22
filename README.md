@@ -3,7 +3,7 @@
   <img src="icon-light.png" alt="Rusty Dig icon: a shovel with Ferris the crab" width="230" align="left">
 </picture>
 
-# Rusty Dig
+### Rusty Dig
 
 **A macro for DIG, the Roblox experience created by WoozyNate.** Written in Rust, for Windows.
 
