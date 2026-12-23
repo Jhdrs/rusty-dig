@@ -18,8 +18,11 @@ It digs, plays the minigame, sells and chisels for you, with a small status stri
 - **Dig:** digs in the area you mark, or turning in place, and plays the minigame.
 - **Passive:** you move and dig, and it only plays the minigame.
 - **Chisel:** chisels a charm until it has the stats you want.
-- **Around the digging:** Auto Sell, Auto favorite, Gear swap, Auto Totem, Auto Horn, and a filter to dig only the rarities you choose.
+- **Auto Sell:** with the gamepass, or at a Merchant by the path you show it.
+- **Player guard:** stops digging while another player is near.
+- **Around the digging:** Auto favorite, Gear swap, Auto Totem, Auto Horn, and a filter to dig only the rarities you choose.
 - **Overlay:** your area, the holes around it, the players nearby and the rare craters, drawn over the game and on its map.
+- **History:** what your runs did in the last 30 days.
 - **Efficiency:** uses as little of the PC as it can.
 
 ## How to use
@@ -35,6 +38,7 @@ It digs, plays the minigame, sells and chisels for you, with a small status stri
 | F3 | Show or hide the overlay |
 | F4 | Mark the area (Esc cancels) |
 | F5 | Clear the area |
+| F6 | Start or finish recording the path to the Merchant |
 | F8 | Quit |
 
 Windows may warn that it does not know the program, because it has no paid Windows certificate. You can check the download yourself: see [SECURITY.md](SECURITY.md).
@@ -42,7 +46,7 @@ Windows may warn that it does not know the program, because it has no paid Windo
 ## Privacy
 
 - It collects nothing about you: no telemetry, no accounts, no identifiers.
-- Its logs stay on your PC and are deleted after 30 days.
+- Its logs and its history stay on your PC and are deleted after 30 days. They include the names of the players that came near you in the game.
 - It connects only to GitHub, and only for updates: once each time it opens, to look for a new version, and when you press **Check for updates** or **Install**. The first time you open it, it does not connect, so you can turn the look at opening off before it ever happens.
 - To turn it off: Settings > Info > **Look for updates when it opens**. Then it connects only when you press a button.
 
