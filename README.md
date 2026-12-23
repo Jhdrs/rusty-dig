@@ -7,7 +7,7 @@
 
 **A macro for DIG, the Roblox experience created by WoozyNate.** Written in Rust, for Windows.
 
-It digs, plays the minigame, sells and chisels for you, with a small window over the game and an overlay that shows what it sees.
+It digs, plays the minigame, sells and chisels for you, with a small status strip over the game and an overlay that shows what it sees.
 
 **[Download the latest version](https://github.com/Jhdrs/rusty-dig/releases/latest)**
 
