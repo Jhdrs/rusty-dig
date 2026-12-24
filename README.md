@@ -23,6 +23,7 @@ It digs, plays the minigame, sells and chisels for you, with a small status stri
 - **Around the digging:** Auto favorite, Gear swap, Auto Totem, Auto Horn, and a filter to dig only the rarities you choose.
 - **Overlay:** your area, the holes around it, the players nearby and the rare craters, drawn over the game and on its map.
 - **History:** what your runs did in the last 30 days.
+- **Discord:** if you want, messages in your own channel: how the session goes, Secrets, reconnections and problems.
 - **Efficiency:** uses as little of the PC as it can.
 
 ## How to use
@@ -46,9 +47,12 @@ Windows may warn that it does not know the program, because it has no paid Windo
 ## Privacy
 
 - It collects nothing about you: no telemetry, no accounts, no identifiers.
-- Its logs and its history stay on your PC and are deleted after 30 days. They include the names of the players that came near you in the game.
-- It connects only to GitHub, and only for updates: once each time it opens, to look for a new version, and when you press **Check for updates** or **Install**. The first time you open it, it does not connect, so you can turn the look at opening off before it ever happens.
-- To turn it off: Settings > Info > **Look for updates when it opens**. Then it connects only when you press a button.
+- Its logs and its history stay on your PC and are deleted after 30 days. They include the names of the players that came near you in the game. **Share logs**, in Settings > Info, puts the logs in a ZIP in your Downloads folder, and sends it nowhere: that is up to you.
+- On your keyboard it looks only for its own keys, the ones above and Esc. To stay in the server, Windows tells it only when you last used your keyboard or mouse, never what you pressed.
+- It connects to GitHub, only for updates: once each time it opens, to look for a new version, and when you press **Check for updates** or **Install**. The first time you open it, it does not connect, so you can turn the look at opening off before it ever happens.
+- To turn it off: Settings > Info > **Look for updates when it opens**. Then it connects to GitHub only when you press a button.
+- It connects to Discord only if you add your own webhook in Settings > Discord, to send the messages you choose there. They have no names: not yours, not other players', not the server's.
+- It connects to nothing else. Both sites see your IP address, as any website does.
 
 ## Safe updates
 

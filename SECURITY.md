@@ -4,7 +4,7 @@
 
 Please report security problems in private: open the **Security** tab of this repository and press **Report a vulnerability**. Do not open a public issue for them.
 
-Do not attach the ZIP that **Zip logs** makes to a public issue: it can hold other players' usernames.
+Do not attach the ZIP that **Share logs** makes to a public issue: it can hold other players' usernames.
 
 Only the latest version gets fixes.
 
@@ -42,5 +42,8 @@ The program also has a **Check files** button, in Settings > Info. It finds dama
 
 - It reads Roblox's memory and sends keys and clicks to it. It does not write to the game's memory or change its files.
 - It does not need to run as administrator.
-- It connects only to GitHub, and only for updates: to look for a new version when it opens (not the first time, and you can turn it off in Settings > Info), when you press **Check for updates**, and when you accept an update. It sends nothing about you or your PC; GitHub sees your IP address, as any website does.
+- It connects to GitHub, only for updates: to look for a new version when it opens (not the first time, and you can turn it off in Settings > Info), when you press **Check for updates**, and when you accept an update. It sends nothing about you or your PC; GitHub sees your IP address, as any website does.
+- It connects to Discord only if you add a webhook in Settings > Discord, to send to your channel the messages you choose. The webhook is saved encrypted for your Windows user, and the program never shows it again or writes it in the logs. **Remove** deletes it from your PC; to make it useless everywhere, delete it in Discord too.
+- It connects to nothing else.
+- On your keyboard it looks only for its own keys (F1, F3, F4, F5, F6, F8 and Esc). To stay in the server, it asks Windows when you last used your keyboard or mouse, which does not say what you pressed.
 - Its settings and logs are in `%LOCALAPPDATA%\dig-rs`. Delete that folder to remove them.
