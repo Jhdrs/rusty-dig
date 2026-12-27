@@ -13,6 +13,8 @@ It digs, plays the minigame, sells and chisels for you, with a small status stri
 
 <br clear="left">
 
+> **Rusty Dig is now feature complete.** DIG is no longer receiving updates, so no new features are planned. Fixes may still be released when a Roblox update breaks something, or for performance and stability problems. Thank you to everyone who used it and helped test it.
+
 ## What it does
 
 - **Dig:** digs in the area you mark, or turning in place, and plays the minigame.
@@ -21,7 +23,8 @@ It digs, plays the minigame, sells and chisels for you, with a small status stri
 - **Auto Sell:** with the gamepass, or at a Merchant by the path you show it.
 - **Player guard:** stops digging while another player is near.
 - **Around the digging:** Auto favorite, Gear swap, Auto Totem, Auto Horn, and a filter to dig only the rarities you choose.
-- **Overlay:** your area, the holes around it, the players nearby and the rare craters, drawn over the game and on its map.
+- **Overlay:** your area, the holes around it, the players nearby and the rare craters, drawn over the game and on its map. Hold F3 to see only one part of it.
+- **System tray:** hide the program next to the Windows clock. From there, Silent Passive Mode plays only the minigame, with nothing on the screen.
 - **History:** what your runs did in the last 30 days.
 - **Discord:** if you want, messages in your own channel: how the session goes, Secrets, reconnections and problems.
 - **Efficiency:** uses as little of the PC as it can.
@@ -37,6 +40,8 @@ It digs, plays the minigame, sells and chisels for you, with a small status stri
 |---|---|
 | F1 | Start or stop |
 | F3 | Show or hide the overlay |
+| F3, held | Next overlay mode: Only Area, Only Players, Only Server, Only Minigame, and back to normal |
+| F3, twice | In Only Players, show the players only on the map, or everywhere again |
 | F4 | Mark the area (Esc cancels) |
 | F5 | Clear the area |
 | F6 | Start or finish recording the path to the Merchant |
@@ -56,7 +61,7 @@ Windows may warn that it does not know the program, because it has no paid Windo
 
 ## Safe updates
 
-Every release is signed with a key that is kept off GitHub. An arrow at the top of the window tells you when there is a new version. The program installs it only if you accept it and the signature is valid, and it keeps the version you had if the new one does not start.
+Every release is signed with a key that is kept off GitHub. A download arrow at the top of the window tells you when there is a new version. The program installs it only if you accept it and the signature is valid, and it keeps the version you had if the new one does not start.
 
 **Check files**, in Settings > Info, tells whether your copy is exactly the one that was signed. To check a download without trusting the program, follow the steps in [SECURITY.md](SECURITY.md).
 
